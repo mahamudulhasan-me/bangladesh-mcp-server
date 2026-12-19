@@ -20,7 +20,7 @@ const result = (structuredContent: Record<string, unknown>) => ({
 });
 
 export function createServer(): McpServer {
-  const server = new McpServer({ name: "bangladesh-mcp-server", version: "0.1.0" });
+  const server = new McpServer({ name: "bangladesh-mcp-server", version: "1.0.0" });
 
   server.registerTool("search_address", {
     title: "Search Bangladesh address",
