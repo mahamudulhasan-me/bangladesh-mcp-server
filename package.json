@@ -1,6 +1,7 @@
 {
   "name": "bangladesh-mcp-server",
-  "version": "0.1.0",
+  "version": "1.0.0",
+  "mcpName": "io.github.mahamudulhasan-me/bangladesh-mcp-server",
   "description": "Read-only MCP server for Bangladesh address search, Gaibandha upazilas and national emergency numbers. No API key.",
   "type": "module",
   "bin": {
@@ -9,6 +10,7 @@
   "files": [
     "dist",
     "data",
+    "server.json",
     "README.md",
     "LICENSE",
     "NOTICE.md"
@@ -18,7 +20,8 @@
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "npm run build && node --test tests/*.test.mjs",
     "start": "node dist/index.js",
-    "dev": "tsx src/index.ts"
+    "dev": "tsx src/index.ts",
+    "prepack": "npm run build"
   },
   "engines": {
     "node": ">=20"
@@ -42,5 +45,20 @@
     "@types/node": "^24.0.0",
     "tsx": "^4.0.0",
     "typescript": "^5.0.0"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "author": "Mahamudul Hasan",
+  "homepage": "https://github.com/mahamudulhasan-me/bangladesh-mcp-server#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mahamudulhasan-me/bangladesh-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mahamudulhasan-me/bangladesh-mcp-server/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   }
 }

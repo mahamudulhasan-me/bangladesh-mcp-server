@@ -21,7 +21,15 @@ Every result includes both a text block and `structuredContent` matching the too
 
 ## Install
 
-From source (until published to npm):
+Run it with one command (Node.js 20+):
+
+```bash
+npx -y bangladesh-mcp-server
+```
+
+That starts the stdio MCP server and waits silently for an MCP host; that is correct. For a permanent install: `npm install -g bangladesh-mcp-server`, then run `bangladesh-mcp-server`.
+
+From source:
 
 ```bash
 git clone https://github.com/mahamudulhasan-me/bangladesh-mcp-server.git
@@ -32,12 +40,10 @@ npm run build
 
 ## Configure your agent
 
-Replace `/absolute/path/to/bangladesh-mcp-server` with your clone path.
-
 ### Claude Code
 
 ```bash
-claude mcp add bangladesh -- node /absolute/path/to/bangladesh-mcp-server/dist/index.js
+claude mcp add bangladesh -- npx -y bangladesh-mcp-server
 ```
 
 ### Claude Desktop / Cursor
@@ -48,8 +54,8 @@ Add to `claude_desktop_config.json` (Claude Desktop) or `.cursor/mcp.json` (Curs
 {
   "mcpServers": {
     "bangladesh": {
-      "command": "node",
-      "args": ["/absolute/path/to/bangladesh-mcp-server/dist/index.js"]
+      "command": "npx",
+      "args": ["-y", "bangladesh-mcp-server"]
     }
   }
 }
@@ -64,12 +70,14 @@ Add to `.vscode/mcp.json`:
   "servers": {
     "bangladesh": {
       "type": "stdio",
-      "command": "node",
-      "args": ["/absolute/path/to/bangladesh-mcp-server/dist/index.js"]
+      "command": "npx",
+      "args": ["-y", "bangladesh-mcp-server"]
     }
   }
 }
 ```
+
+From a source clone, replace the `npx` command above with `node` and the absolute path to `dist/index.js`.
 
 Then ask your agent, for example: *"গাইবান্ধা জেলার উপজেলাগুলো কী কী?"* or *"Which district is Gobindaganj in, and what is the fire service number?"*
 

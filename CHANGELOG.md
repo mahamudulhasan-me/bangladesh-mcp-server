@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0 — 2026-12-19
+
+- npm packaging: `npx -y bangladesh-mcp-server` bin entry, files whitelist, public publish config.
+- MCP Registry metadata: `mcpName` in `package.json` and root `server.json` (`io.github.mahamudulhasan-me/bangladesh-mcp-server`).
+- README one-command install and npx-based client configuration for Claude Code, Claude Desktop, Cursor and VS Code.
+
 ## 0.1.0 — 2026-12-19
 
 - Initial release: stdio MCP server on the official TypeScript SDK v2.

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mahamudulhasan-me/bangladesh-mcp-server",
+  "title": "Bangladesh MCP Server",
+  "description": "Verified Bangladesh place search in Bangla/English for AI agents. Read-only, no API key.",
+  "repository": {
+    "url": "https://github.com/mahamudulhasan-me/bangladesh-mcp-server",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "bangladesh-mcp-server",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
