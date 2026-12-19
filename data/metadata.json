@@ -1,0 +1,30 @@
+{
+  "name": "bangladesh-address-data",
+  "version": "0.1.0",
+  "retrieved": "2026-12-19",
+  "counts": {
+    "divisions": 8,
+    "districts": 64,
+    "upazilas": 495,
+    "city_corporations": 12,
+    "adm3_total": 507
+  },
+  "scope": "Divisions, districts, upazilas and city corporations. Unions are intentionally excluded in this version: published union counts disagree and ADM4 is not officially confirmed (see README).",
+  "sources": [
+    {
+      "name": "Bangladesh - Subnational Administrative Boundaries (OCHA COD-AB v03)",
+      "publisher": "OCHA Field Information Services Section (FISS) on HDX",
+      "source": "Bangladesh Bureau of Statistics (BBS)",
+      "url": "https://data.humdata.org/dataset/cod-ab-bgd",
+      "licence": "CC BY 3.0 IGO",
+      "xlsx_sha256": "413aaf4d513f88e52c6f4cc377ca8f467318e84065cfc32435a05a731082ec2e",
+      "used_for": "English names, BBS codes, HDX P-codes, parents, area_sqkm"
+    },
+    {
+      "name": "nuhil/bangladesh-geocode",
+      "url": "https://github.com/nuhil/bangladesh-geocode",
+      "licence": "MIT (Copyright (c) 2014 Nuhil Mehdy)",
+      "used_for": "Bangla names and reference-point coordinates, joined on BBS code"
+    }
+  ]
+}

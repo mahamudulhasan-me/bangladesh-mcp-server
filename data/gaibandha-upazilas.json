@@ -1,0 +1,135 @@
+[
+  {
+    "name_en": "Gaibandha Sadar",
+    "name_bn": "গাইবান্ধা সদর",
+    "slug": "gaibandha-sadar",
+    "admin_level": "ADM3",
+    "district_en": "Gaibandha",
+    "district_bn": "গাইবান্ধা",
+    "division_en": "Rangpur",
+    "centroid": [
+      89.56664228986483,
+      25.34974829102689
+    ],
+    "bbox": [
+      89.43052,
+      25.22033,
+      89.74774,
+      25.4463
+    ]
+  },
+  {
+    "name_en": "Gobindaganj",
+    "name_bn": "গোবিন্দগঞ্জ",
+    "slug": "gobindaganj",
+    "admin_level": "ADM3",
+    "district_en": "Gaibandha",
+    "district_bn": "গাইবান্ধা",
+    "division_en": "Rangpur",
+    "centroid": [
+      89.36914557928161,
+      25.15710178352384
+    ],
+    "bbox": [
+      89.18391,
+      25.04038,
+      89.53021,
+      25.25406
+    ]
+  },
+  {
+    "name_en": "Palashbari",
+    "name_bn": "পলাশবাড়ী",
+    "slug": "palashbari",
+    "admin_level": "ADM3",
+    "district_en": "Gaibandha",
+    "district_bn": "গাইবান্ধা",
+    "division_en": "Rangpur",
+    "centroid": [
+      89.39677176206439,
+      25.263608882914244
+    ],
+    "bbox": [
+      89.25611,
+      25.18681,
+      89.5303,
+      25.31458
+    ]
+  },
+  {
+    "name_en": "Fulchhari",
+    "name_bn": "ফুলছড়ি",
+    "slug": "fulchhari",
+    "admin_level": "ADM3",
+    "district_en": "Gaibandha",
+    "district_bn": "গাইবান্ধা",
+    "division_en": "Rangpur",
+    "centroid": [
+      89.65395687840437,
+      25.254397204524224
+    ],
+    "bbox": [
+      89.56105,
+      25.09471,
+      89.75633,
+      25.3871
+    ]
+  },
+  {
+    "name_en": "Sadullapur",
+    "name_bn": "সাদুল্লাপুর",
+    "slug": "sadullapur",
+    "admin_level": "ADM3",
+    "district_en": "Gaibandha",
+    "district_bn": "গাইবান্ধা",
+    "division_en": "Rangpur",
+    "centroid": [
+      89.42638403500312,
+      25.394736512368024
+    ],
+    "bbox": [
+      89.33021,
+      25.29244,
+      89.5205,
+      25.50783
+    ]
+  },
+  {
+    "name_en": "Saghatta",
+    "name_bn": "সাঘাটা",
+    "slug": "saghatta",
+    "admin_level": "ADM3",
+    "district_en": "Gaibandha",
+    "district_bn": "গাইবান্ধা",
+    "division_en": "Rangpur",
+    "centroid": [
+      89.56379243102195,
+      25.12334146265903
+    ],
+    "bbox": [
+      89.48586,
+      25.03792,
+      89.65601,
+      25.2378
+    ]
+  },
+  {
+    "name_en": "Sundarganj",
+    "name_bn": "সুন্দরগঞ্জ",
+    "slug": "sundarganj",
+    "admin_level": "ADM3",
+    "district_en": "Gaibandha",
+    "district_bn": "গাইবান্ধা",
+    "division_en": "Rangpur",
+    "centroid": [
+      89.56390048719017,
+      25.510048424176688
+    ],
+    "bbox": [
+      89.40304,
+      25.39768,
+      89.70683,
+      25.64901
+    ]
+  }
+]
