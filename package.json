@@ -1,0 +1,46 @@
+{
+  "name": "bangladesh-mcp-server",
+  "version": "0.1.0",
+  "description": "Read-only MCP server for Bangladesh address search, Gaibandha upazilas and national emergency numbers. No API key.",
+  "type": "module",
+  "bin": {
+    "bangladesh-mcp-server": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "data",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bangladesh",
+    "bangla",
+    "ai-agent",
+    "address",
+    "open-data"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.6.0",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
