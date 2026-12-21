@@ -9,7 +9,15 @@
     "enabled": true
   },
   "files": {
-    "includes": ["src/**", "tests/**", "package.json", "biome.json", "server.json", "tsconfig.json"]
+    "includes": [
+      "src/**",
+      "tests/**",
+      "package.json",
+      "biome.json",
+      "server.json",
+      "glama.json",
+      "tsconfig.json"
+    ]
   },
   "formatter": {
     "enabled": true,
