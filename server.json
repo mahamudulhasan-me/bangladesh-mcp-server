@@ -7,12 +7,12 @@
     "url": "https://github.com/mahamudulhasan-me/bangladesh-mcp-server",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "bangladesh-mcp-server",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "transport": {
         "type": "stdio"
       }
