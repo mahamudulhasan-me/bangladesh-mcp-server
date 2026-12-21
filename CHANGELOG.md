@@ -5,7 +5,7 @@
 - Tool descriptions now include usage guidance and every input/output field is described, so agents can pick the right tool and parameter without guessing.
 - `get_place` and `get_children` are exact-only as documented: partial or misspelled identifiers return `found: false` instead of a fuzzy neighbour. `search_address` remains the fuzzy path.
 - Bundled JSON is validated with Zod at startup (schema, counts 8/64/495/12, unique id/P-code/path, parent references) and fails fast with the filename on corrupt data. Lookups use precomputed indexes.
-- CI on Node 20/22/24 (lint, format check, typecheck, tests, pack dry-run) and Biome lint/format setup.
+- Biome lint/format setup with `lint`, `format:check` and `check` scripts.
 - README install section is honest about npm publish being pending; source install is the working path until publish.
 
 ## 1.0.0 — 2026-12-19
